@@ -1,0 +1,4 @@
+interface:
+  display_name: "决定签"
+  short_description: "纠结太久时，先替你选一个；看你是松口气，还是立刻想反驳"
+  default_prompt: "使用 $decision-sign：今晚有个局，去怕累，不去又怕错过。你先替我选。"
